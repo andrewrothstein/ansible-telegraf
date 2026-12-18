@@ -1,6 +1,6 @@
 ---
 # defaults file for telegraf
-telegraf_ver: 1.40.4
+telegraf_ver: 1.41.0
 telegraf_mirror: https://dl.influxdata.com/telegraf/releases
 telegraf_arch_map:
   386: i386
@@ -3837,3 +3837,38 @@ telegraf_checksums:
     windows_amd64: sha256:6d0432c641f68caae2b8af416accbcbc62497c85e534dffbca82652dd336e8be
     # https://dl.influxdata.com/telegraf/releases/telegraf-1.40.4_windows_i386.zip
     windows_i386: sha256:f315de6c1101d64640de9ebdfc39880e139d6ef6f121117d40572bc5aca7cb3e
+  '1.41.0':
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9217d5661dfc236134e8bcd69f19f929f146e314a36413e3fed83e92beee1e2e
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:ca7bfcb6baffb39a1fb4f41ab92ded58ea25a1664f6411dff5f58cf3afef88c1
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:8bf227285c96e2c7efa42dc184b4a8b8bb7b7a8fd40a57bdc8ea49929838c170
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_freebsd_armv7.tar.gz
+    freebsd_armv7: sha256:c0e3836a1e2d096aa20a288f43c3bf7f0025bd0fb9c62e8fdb032bacadf8899f
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_freebsd_i386.tar.gz
+    freebsd_i386: sha256:9d9d4e7c2add869852154e61c1e612c30d6ca63486f02e20acfc63d790d18e2a
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_amd64.tar.gz
+    linux_amd64: sha256:8e10ad9f5e9fec08050bdefb435fb34618cc86fde6d0fabb0eae1ace3192ccdd
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_arm64.tar.gz
+    linux_arm64: sha256:c7cc404ac022246f6a1d02b697954013a902366296943237b828b286602e1b5c
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_armel.tar.gz
+    linux_armel: sha256:983e6ff50aaa3e047c2ce8c007a539840584063e9e82c8848532a4db4513e9b6
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_armhf.tar.gz
+    linux_armhf: sha256:3cdfc2d0b2d5ba796f8228b81da717877f2c5c9792e05bbaea98590aa97c6da4
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_i386.tar.gz
+    linux_i386: sha256:dfc6d7bb80548984af326a5f000af9b959bba4999e56aef21be41022a1b93a86
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_mips.tar.gz
+    linux_mips: sha256:244cf6d4efda48221a9be49d21c7f83b343f106648388640121c829cfd1eb912
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_mipsel.tar.gz
+    linux_mipsel: sha256:0fa066fed6d6b6229a111c9782836e153f11acbad901a36f0fdacff258bc4784
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:d4f3758ff9d3c43a6c1c280966d1c296b8a7d1d977272cb3256583d8fa43b69e
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_riscv64.tar.gz
+    linux_riscv64: sha256:021720d6106c93f6b1e9211a89322aeb756503120f3d1b59618c8f19ae5f1a7f
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_linux_s390x.tar.gz
+    linux_s390x: sha256:d8636d1647f0162694aae4c569b81b53de9fb59c4b818caec49bd44e79b8f9e2
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_windows_amd64.zip
+    windows_amd64: sha256:600528319d754731998e665ffa2ba51d4e17a82e2f4824c3686dee3533ca0c32
+    # https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_windows_i386.zip
+    windows_i386: sha256:7cc20c68864c2721ff34726d912968046ad7ee88c0fcd201329cdc66182f6ecf
