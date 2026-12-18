@@ -55,6 +55,6 @@ dl_ver()
     dl "$ver" windows i386 zip
 }
 
-for v in "${@:-1.40.4}"; do
+for v in "${@:-1.41.0}"; do
     dl_ver "$v"
 done
